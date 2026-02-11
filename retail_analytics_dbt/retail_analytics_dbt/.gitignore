@@ -1,4 +1,21 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
 
+# dbt
 target/
 dbt_packages/
 logs/
+
+# macOS
+.DS_Store
+
+# data / artifacts
+*.parquet
+*.csv
+*.zip
+*.pkl
+*.db
